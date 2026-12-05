@@ -60,21 +60,19 @@ A look at UI work across Roblox, a custom game menu, and a Ren'Py visual novel �
 
 I'm skilled in level design and an enthusiast for environmental storytelling. Here are some examples of my work:
 
-| Bunk room | Generator room |
+| Storage room — view 1 | Storage room — view 2 |
 | :---: | :---: |
-| ![Bunk room](assets/level-design/bunk-room.jpg) | ![Generator room](assets/level-design/generator-room.jpg) |
-| **Bunk room** — Source engine | **Generator room** — Source engine |
+| ![Storage room — view 1](assets/level-design/storage-room-1.jpg) | ![Storage room — view 2](assets/level-design/storage-room-2.jpg) |
 
-| Sewer tunnel | Sewer cistern |
+| Sewer — view 1 | Sewer — view 2 |
 | :---: | :---: |
-| ![Sewer tunnel](assets/level-design/sewer-tunnel.jpg) | ![Sewer cistern](assets/level-design/sewer-cistern.jpg) |
-| **Sewer tunnel** — Source engine | **Sewer cistern** — Source engine |
+| ![Sewer — view 1](assets/level-design/sewer-1.jpg) | ![Sewer — view 2](assets/level-design/sewer-2.jpg) |
 
 **Unfinished — no art pass**
 
-![Unfinished parking garage](assets/level-design/unfinished-parking.jpg)
+![Unfinished level blockout](assets/level-design/unfinished-parking.jpg)
 
-*Parking garage — layout and blockout only*
+*Layout and blockout only*
 
 ### Source Filmmaker
 
