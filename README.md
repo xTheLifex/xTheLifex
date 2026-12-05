@@ -18,14 +18,13 @@ I build games, tools, and worlds — from gameplay systems and interfaces to lev
 
 I'm passionate about game development, programming, level design, modding, and creating fun experiences — and most importantly, art.
 
-I've spent years prototyping personal hobby projects across a range of engines, and I'm currently developing a [custom Lua game engine](https://github.com/xTheLifex/station-architect) on top of **Love2D**.
+I've spent years prototyping personal hobby projects across a range of engines, including a [custom Lua game engine](https://github.com/xTheLifex/station-architect) built on top of **Love2D**.
 
 | | |
 | :--- | :--- |
 | **Focus** | Gameplay programming · UI design · Level design · SFM posters |
 | **Languages** | Lua (Garry's Mod, Roblox, Love2D) · C# |
 | **Engines & tools** | Unity · Godot · GameMaker: Studio 1 & 2 · Roblox · Love2D · Ren'Py · RPG Maker |
-| **Currently building** | [Station Architect](https://github.com/xTheLifex/station-architect) |
 
 ---
 
@@ -34,9 +33,13 @@ I've spent years prototyping personal hobby projects across a range of engines, 
 ### Programming
 
 - Prototyped an **educational mobile game** for my local government using **Unity**. The project is private because it contains sensitive/personal information — happy to show it on request.
-- Develop a [custom Lua game engine](https://github.com/xTheLifex/station-architect) built on top of **Love2D** for hobby projects.
+- Built a [custom Lua game engine](https://github.com/xTheLifex/station-architect) on top of **Love2D** for hobby projects.
 - Extensive experience with **Lua scripting** across [**Garry's Mod**](https://github.com/xTheLifex/Refugees-Hl2RP), **Roblox**, and **Love2D**.
 - Years of prototyping across **Unity**, **Godot**, **GameMaker: Studio 1 & 2**, **Roblox**, **Ren'Py**, **RPG Maker**, and **Love2D**.
+
+---
+
+## Selected Work
 
 ### UI & Design
 
