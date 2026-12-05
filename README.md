@@ -8,7 +8,7 @@ I build games, tools, and worlds — from gameplay systems and interfaces to lev
 
 [![Support me on Ko-fi](assets/ko-fi.svg)](https://ko-fi.com/H2H219OJPF)
 
-[About](#about-me) · [Work](#selected-work) · [Projects](#featured-projects) · [Contact](#contact)
+[About](#about-me) · [Work](#selected-work) · [Contact](#contact)
 
 </div>
 
@@ -78,21 +78,9 @@ I'm skilled in level design and an enthusiast for environmental storytelling. He
 
 I also make posters in SFM, and I'm learning S2FM as well.
 
-| Stylized character poster | TF2 poster |
+| Murder Drones render — my first render | GMod-style menu — Source 2 |
 | :---: | :---: |
-| ![Stylized character poster](assets/sfm/stylized-character-poster.jpg) | ![TF2 poster](assets/sfm/tf2-poster.jpg) |
-| **Stylized character piece** | **TF2 scene** |
-
----
-
-## Featured Projects
-
-| Project | Description |
-| :--- | :--- |
-| **[Station Architect](https://github.com/xTheLifex/station-architect)** | A game based on Space Station 13 and inspired by Prison Architect and RimWorld, built on a custom Lua engine for Love2D. |
-| **[Combine Assault](https://github.com/xTheLifex/combine-assault)** | A Garry's Mod gamemode inspired by Helldivers 2. |
-| **[Event Horizon](https://github.com/xTheLifex/Event-Horizon)** | A Garry's Mod RTS gamemode. |
-| **[Moon Invaders](https://github.com/xTheLifex/moon-invaders)** | A Space Invaders clone built for teaching purposes. |
+| ![Murder Drones render](assets/sfm/murder-drones-render.jpg) | ![GMod-style menu in Source 2](assets/sfm/gmod-source2-menu.jpg) |
 
 ---
 
